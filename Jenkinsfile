@@ -5,7 +5,7 @@ pipeline {
         // Change these 3 values to match your setup
         AWS_REGION      = 'us-east-1'
         AWS_ACCOUNT_ID  = '683003725411'
-        ECR_REPO        = 'jenkins-eks-demo'
+        ECR_REPO        = 'my-app-ecr'
         CLUSTER_NAME    = 'my-cluster'
 
         // Built from the above — don't change these
