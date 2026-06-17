@@ -6,7 +6,7 @@ pipeline {
         AWS_REGION      = 'us-east-1'
         AWS_ACCOUNT_ID  = '683003725411'
         ECR_REPO        = 'my-app-ecr'
-        CLUSTER_NAME    = 'my-cluster'
+        CLUSTER_NAME    = 'my-cluster1'
 
         // Built from the above — don't change these
         ECR_REGISTRY    = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
